@@ -1,0 +1,19 @@
+{
+  "name": "security-checker-pugi",
+  "version": "0.1.0",
+  "description": "Check a public website for security configuration issues and explain findings.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io/security/audit",
+  "keywords": [
+    "security",
+    "website",
+    "headers"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "repository": "https://github.com/pugi-io/security-checker-claude-plugin"
+}
